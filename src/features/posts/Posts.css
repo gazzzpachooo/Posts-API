@@ -1,0 +1,58 @@
+.posts-container{
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+
+.posts-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.btn{
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(103, 151, 255, 0.904);
+    color: white;
+
+}
+
+.btn:hover{
+    cursor: pointer;
+}
+
+.forma-wrapper{
+    max-width: 50%;
+    margin: 0 auto;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
+.forma{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+textarea{
+    max-width: 428px;
+    min-width: 428px;
+    min-height: 150px;
+    padding: 10px;
+}
+
+.forma input {
+    padding: 10px;
+
+}
